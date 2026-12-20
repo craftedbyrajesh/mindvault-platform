@@ -1,0 +1,10 @@
+spring:
+  profiles:
+    active: dev
+  application:
+    name: mindvault-api
+  config:
+    import: "optional:file:.env[.properties]"
+
+server:
+  port: 8081
